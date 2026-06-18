@@ -1,0 +1,28 @@
+{
+  "title": "Hello",
+  "subtitle": "25+ Years of Excellence in Pre-Engineered Buildings, Steel Structures, and Industrial Fabrication.",
+  "ctaText1": "Get Free Quote",
+  "ctaLink1": "/contact",
+  "ctaText2": "View Projects",
+  "ctaLink2": "/projects",
+  "videoUrl": "/videos/industrial_hero.mp4",
+  "imageUrl": "/images/hero-fallback.jpg",
+  "stats": [
+    {
+      "value": "25+",
+      "label": "Years Experience"
+    },
+    {
+      "value": "250+",
+      "label": "Daily Fab Capacity (Tons)"
+    },
+    {
+      "value": "60+",
+      "label": "Projects Yearly"
+    },
+    {
+      "value": "100%",
+      "label": "Client Satisfaction"
+    }
+  ]
+}

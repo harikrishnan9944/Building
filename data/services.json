@@ -1,0 +1,128 @@
+[
+  {
+    "id": "peb",
+    "title": "Pre Engineered Buildings",
+    "description": "Custom designed, highly durable, and cost-effective PEB steel frames constructed in half the time of conventional concrete buildings.",
+    "icon": "Layers",
+    "image": "/images/services/peb.jpg",
+    "features": ["Rapid erection timelines", "Clear span up to 90m", "Low maintenance cost", "Highly expandable layout"],
+    "details": "Our Pre-Engineered Buildings (PEBs) are engineered using state-of-the-art computer design programs. Every component, including the primary frames, secondary structural elements, and cladding sheets, is pre-cut, pre-drilled, and welded in our factories before being transported to site for rapid bolted erection. This method ensures maximum quality control and minimizes construction schedules."
+  },
+  {
+    "id": "industrial-fabrication",
+    "title": "Industrial Fabrication",
+    "description": "High-precision heavy metal fabrication of girders, columns, trusses, and custom equipment based on complex blueprints.",
+    "icon": "Hammer",
+    "image": "/images/services/fabrication.jpg",
+    "features": ["CNC cutting and drilling", "Heavy-duty load testing", "Robotic MIG welding", "Custom sheet metalwork"],
+    "details": "We specialize in custom industrial fabrication for factories and processing plants. Using state-of-the-art automated machinery, we manufacture top-tier steel components, heavy-duty girders, and custom machine frames. All welds are verified using ultrasonic and radiography testing to guarantee structural safety under extreme dynamic stresses."
+  },
+  {
+    "id": "structural-steel",
+    "title": "Structural Steel",
+    "description": "Heavy-duty structural steel frameworks for high-rise commercial structures, power plants, and industrial complexes.",
+    "icon": "Grid",
+    "image": "/images/services/structural.jpg",
+    "features": ["High-yield strength material", "Detailed 3D Tekla modeling", "Wind & seismic load compliance", "Bolted connection designs"],
+    "details": "Shree Nivi Buildtech manufactures structural steel components that form the core skeleton of modern infrastructures. Our processing includes automatic shot blasting, primer coatings, and high-strength bolted connection preparation. We work strictly in accordance with local and international steel structure building standards."
+  },
+  {
+    "id": "warehouse-construction",
+    "title": "Warehouse Construction",
+    "description": "Mega-scale logistics centers, cold chain hubs, and storage facilities built with optimized storage volume and ventilation.",
+    "icon": "Warehouse",
+    "image": "/images/services/warehouse.jpg",
+    "features": ["FM2/FM3 floor designs", "Optimized height clearance", "Natural day-lighting system", "Advanced ventilation tech"],
+    "details": "We deliver turnkey industrial warehouse construction services. By optimizing column spacings and height limits, we maximize racking capability for high-density logistics storage. We integrate dock-levelers, fire safety, and highly flat industrial flooring into our layouts."
+  },
+  {
+    "id": "factory-buildings",
+    "title": "Factory Buildings",
+    "description": "Production and assembly plants designed for heavy overhead crane loads, heavy machinery vibrations, and continuous operations.",
+    "icon": "Factory",
+    "image": "/images/services/factory.jpg",
+    "features": ["Heavy crane girder support", "Vibration dampening floor", "Integrated service ducts", "Acoustic insulation panels"],
+    "details": "Our factory buildings are engineered to withstand the rigorous demands of manufacturing facilities. We coordinate with plant engineers to plan optimal locations for heavy machines, overhead gantry cranes (up to 100+ Tons), and integrated utilities routes including compressed air, electrical cable trays, and steam lines."
+  },
+  {
+    "id": "cold-storage-buildings",
+    "title": "Cold Storage Buildings",
+    "description": "Controlled temperature facilities built with high-density polyurethane (PUF) insulation panels to preserve food and medicine.",
+    "icon": "Snowflake",
+    "image": "/images/services/coldstorage.jpg",
+    "features": ["Hermetic joints sealing", "PUF sandwich panels design", "Anti-frost floor heaters", "Precise humidity systems"],
+    "details": "We build highly insulated cold storage and thermal warehouses. Utilizing high-efficiency PUF/PIR sandwich panels, thermal breaks, and vapor-barrier joints, we ensure zero temperature leakage. Our structural designs prevent ground condensation and thermal floor cracking."
+  },
+  {
+    "id": "industrial-sheds",
+    "title": "Industrial Sheds",
+    "description": "Affordable, quick-assembly sheds for small workshops, agricultural processing units, and storage extensions.",
+    "icon": "Tent",
+    "image": "/images/services/sheds.jpg",
+    "features": ["High wind speed resistance", "Corrosion resistant sheets", "Cost-effective foundation", "Quick modular setup"],
+    "details": "We offer standard and custom industrial sheds designed for general storage, machinery housing, and small-scale operations. Using high-tensile galvanume cladding sheets and lightweight steel trusses, we deliver robust shelter solutions within extremely short timelines."
+  },
+  {
+    "id": "aircraft-hangars",
+    "title": "Aircraft Hangars",
+    "description": "Ultra-wide, column-free clear span structures designed with specialized sliding hangar door systems and fire fighting foam systems.",
+    "icon": "Plane",
+    "image": "/images/services/hangar.jpg",
+    "features": ["Huge clear-span lengths", "Mega sliding-door guides", "Advanced deluge fire safety", "Corrosive proof finishes"],
+    "details": "Designing and building aircraft hangars requires complex engineering to achieve massive clear spans. We use space frame structures or specialized heavy PEB frames to construct hangars that can easily house commercial jets and helicopters, completed with safety fire foam systems."
+  },
+  {
+    "id": "mezzanine-floors",
+    "title": "Mezzanine Floors",
+    "description": "Multi-tier steel intermediate platforms to maximize vertical workspace and office spacing within existing high-ceiling warehouses.",
+    "icon": "Database",
+    "image": "/images/services/mezzanine.jpg",
+    "features": ["High-load deck sheets", "Modular bolt-together build", "Integrated safety railings", "Optimized column spacing"],
+    "details": "Double or triple your storage/office area without expanding the building footprint. Our custom-designed mezzanine floors are engineered to support heavy storage loads, industrial workstations, or offices, easily bolted inside your existing building shell."
+  },
+  {
+    "id": "portable-cabins",
+    "title": "Portable Cabins",
+    "description": "Mobile container offices, site accommodation bunks, guard booths, and medical clinics that are fully insulated and pre-wired.",
+    "icon": "Box",
+    "image": "/images/services/cabins.jpg",
+    "features": ["Plug-and-play electricals", "Fully insulated interior", "High mobility chassis", "Weatherproof exterior"],
+    "details": "Shree Nivi Buildtech manufactures premium portable cabins and modular site offices. These units are built with high-strength steel frames, rust-resistant external sheeting, comfortable internal wall paneling, insulation, and full electrical wiring ready for connection on-site."
+  },
+  {
+    "id": "heavy-steel-structures",
+    "title": "Heavy Steel Structures",
+    "description": "Massive structural columns, thick-plate girders, and truss bridges engineered for petrochemical refineries and mining plants.",
+    "icon": "ShieldAlert",
+    "image": "/images/services/heavysteel.jpg",
+    "features": ["Thick steel plate welding", "Heavy crane handling capacity", "Radiography verified welds", "Corrosion protection coating"],
+    "details": "For extreme structural applications, we fabricate heavy steel structures containing thick carbon steel sections. These are engineered to support extreme loads, vibration, and thermal expansion inside chemical plants, mining operations, cement factories, and refineries."
+  },
+  {
+    "id": "painting-works",
+    "title": "Painting Works",
+    "description": "Premium protective coatings, fire-retardant intumescent paint, and sandblasting to protect steel from rust and high heat.",
+    "icon": "Paintbrush",
+    "image": "/images/services/painting.jpg",
+    "features": ["SA 2.5 Shotblasting prep", "Intumescent fireproofing", "Epoxy & polyurethane coats", "Salt-spray tested finishes"],
+    "details": "We offer comprehensive surface preparation and painting services for all structural steel products. Our shot blasting lines clean steel to SA 2.5 specifications. We apply advanced epoxy primers, high-gloss polyurethane finishes, and specialized fireproof coatings to ensure long-term durability in marine or high-hazard zones."
+  },
+  {
+    "id": "steel-tanks",
+    "title": "Steel Tanks",
+    "description": "High-capacity fuel, water, and chemical storage tanks fabricated using premium food-grade or corrosion-resistant steel plates.",
+    "icon": "CupSoda",
+    "image": "/images/services/tanks.jpg",
+    "features": ["Liquid-tight double welds", "Custom nozzles & manholes", "Internal lining coatings", "Pressure leakage testing"],
+    "details": "We fabricate above-ground and underground storage steel tanks for industrial liquids. Designed to API standard codes, these tanks support chemical processing, water reserves, and fuel storage. We offer stainless steel, carbon steel, and custom-lined options."
+  },
+  {
+    "id": "industrial-chimneys",
+    "title": "Industrial Chimneys",
+    "description": "Self-supporting or guyed steel stacks designed to withstand high exhaust gas temperatures, wind vortexes, and corrosive acids.",
+    "icon": "Flame",
+    "image": "/images/services/chimneys.jpg",
+    "features": ["Dynamic wind vortex designs", "High-temp internal linings", "Aircraft warning lights", "Access ladder safety cages"],
+    "details": "We design, manufacture, and erect self-supporting and structural steel chimneys for power plants, boilers, and furnaces. Our engineering team calculates wind load vortexes, thermal expansions, and flue gas acid condensation to construct extremely safe discharge stacks."
+  }
+]

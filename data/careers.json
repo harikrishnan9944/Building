@@ -1,0 +1,47 @@
+[
+  {
+    "id": "senior-peb-designer",
+    "title": "Senior PEB Structural Designer",
+    "department": "Engineering Design",
+    "location": "Chennai Office",
+    "type": "Full-time",
+    "experience": "5-8 Years",
+    "description": "We are seeking an experienced structural designer specializing in Tekla Structures and MBS software to design complex Pre-Engineered Buildings, calculate loads, and prepare erection schemes.",
+    "requirements": [
+      "B.E. / M.Tech in Structural Engineering",
+      "Expertise in Tekla Structures, MBS, STAAD.Pro",
+      "In-depth knowledge of IS and AISC codes for steel designs",
+      "Experience executing clear spans greater than 50 meters"
+    ]
+  },
+  {
+    "id": "fabrication-shop-manager",
+    "title": "Fabrication Workshop Manager",
+    "department": "Fabrication & Production",
+    "location": "Chennai Factory",
+    "type": "Full-time",
+    "experience": "8-10 Years",
+    "description": "Responsible for managing workshop operations, automated CNC cutting lines, and robotic welding stations, ensuring throughput targets and strict SA 2.5 shotblasting standards.",
+    "requirements": [
+      "Degree or Diploma in Mechanical / Production Engineering",
+      "Proven track record managing steel fabrication shops (200+ Ton capacity)",
+      "Expertise in welding certifications (AWS / ASME codes)",
+      "Strong leadership and quality control auditing skills"
+    ]
+  },
+  {
+    "id": "site-erection-engineer",
+    "title": "Senior Site Erection Engineer",
+    "department": "Projects & Erection",
+    "location": "Various Project Sites",
+    "type": "Full-time",
+    "experience": "4-6 Years",
+    "description": "Responsible for managing site assembly, bolting, crane operations, and coordinate work safely with structural blueprints, ensuring zero incident site safety.",
+    "requirements": [
+      "B.E. / Diploma in Civil / Mechanical Engineering",
+      "Minimum 4 years experience in heavy steel structural and PEB erection",
+      "Deep understanding of safety standards for crane lifting and rigging",
+      "Willingness to travel and reside near project locations"
+    ]
+  }
+]
